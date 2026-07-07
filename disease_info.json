@@ -1,0 +1,267 @@
+{
+"Apple Apple scab":{
+"description":"A fungal disease affecting apple trees caused by Venturia inaequalis.",
+"symptoms":"Dark olive-green spots on leaves and fruit which later turn black.",
+"treatment":"Apply fungicides and remove infected leaves.",
+"prevention":"Plant resistant varieties and maintain orchard hygiene."
+},
+
+"Apple Black rot":{
+"description":"A fungal disease caused by Botryosphaeria obtusa affecting apples.",
+"symptoms":"Dark lesions on leaves and rotting fruit.",
+"treatment":"Prune infected branches and apply fungicides.",
+"prevention":"Remove fallen fruit and prune trees regularly."
+},
+
+"Apple Cedar apple rust":{
+"description":"A fungal disease that affects apple leaves and fruit.",
+"symptoms":"Bright orange spots on leaves with spore structures.",
+"treatment":"Apply fungicides during early infection.",
+"prevention":"Avoid planting apple trees near cedar trees."
+},
+
+"Apple healthy":{
+"description":"The plant shows no signs of disease.",
+"symptoms":"Leaves appear green and healthy.",
+"treatment":"No treatment required.",
+"prevention":"Maintain proper watering and nutrition."
+},
+
+"Blueberry healthy":{
+"description":"The blueberry plant is healthy.",
+"symptoms":"No visible disease symptoms.",
+"treatment":"No treatment needed.",
+"prevention":"Maintain good soil health."
+},
+
+"Cherry including sour Powdery mildew":{
+"description":"A fungal disease affecting cherry leaves.",
+"symptoms":"White powdery growth on leaf surfaces.",
+"treatment":"Apply sulfur-based fungicides.",
+"prevention":"Ensure good air circulation."
+},
+
+"Cherry including sour healthy":{
+"description":"Healthy cherry plant.",
+"symptoms":"Leaves appear green with no spots.",
+"treatment":"No treatment required.",
+"prevention":"Maintain good plant care."
+},
+
+"Corn maize Cercospora leaf spot Gray leaf spot":{
+"description":"A fungal disease affecting corn leaves.",
+"symptoms":"Gray rectangular lesions on leaves.",
+"treatment":"Apply fungicides.",
+"prevention":"Rotate crops and plant resistant varieties."
+},
+
+"Corn maize Common rust":{
+"description":"A fungal disease in corn caused by Puccinia sorghi.",
+"symptoms":"Reddish-brown pustules on leaves.",
+"treatment":"Use fungicides if severe.",
+"prevention":"Plant resistant hybrids."
+},
+
+"Corn maize Northern Leaf Blight":{
+"description":"A fungal disease affecting maize leaves.",
+"symptoms":"Long gray-green lesions on leaves.",
+"treatment":"Apply fungicides when necessary.",
+"prevention":"Crop rotation and resistant varieties."
+},
+
+"Corn maize healthy":{
+"description":"Healthy maize plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Maintain proper fertilization."
+},
+
+"Grape Black rot":{
+"description":"Fungal disease affecting grapes.",
+"symptoms":"Brown circular leaf spots and fruit rot.",
+"treatment":"Apply fungicides.",
+"prevention":"Prune vines and remove infected fruit."
+},
+
+"Grape Esca Black Measles":{
+"description":"A fungal trunk disease affecting grapevines.",
+"symptoms":"Leaf discoloration and fruit spotting.",
+"treatment":"Remove infected wood.",
+"prevention":"Use clean pruning tools."
+},
+
+"Grape Leaf blight Isariopsis Leaf Spot":{
+"description":"Fungal disease affecting grape leaves.",
+"symptoms":"Small brown spots on leaves.",
+"treatment":"Apply fungicides.",
+"prevention":"Maintain proper vineyard sanitation."
+},
+
+"Grape healthy":{
+"description":"Healthy grapevine.",
+"symptoms":"Green leaves with no spots.",
+"treatment":"None required.",
+"prevention":"Proper vineyard management."
+},
+
+"Orange Haunglongbing Citrus greening":{
+"description":"A bacterial disease affecting citrus plants.",
+"symptoms":"Yellowing leaves and misshapen fruit.",
+"treatment":"No cure currently available.",
+"prevention":"Control insect vectors."
+},
+
+"Peach Bacterial spot":{
+"description":"A bacterial disease affecting peach plants.",
+"symptoms":"Small dark spots on leaves and fruit.",
+"treatment":"Copper sprays.",
+"prevention":"Use resistant varieties."
+},
+
+"Peach healthy":{
+"description":"Healthy peach plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Maintain plant health."
+},
+
+"Pepper bell Bacterial spot":{
+"description":"Bacterial infection in pepper plants.",
+"symptoms":"Dark water-soaked spots on leaves.",
+"treatment":"Copper-based bactericides.",
+"prevention":"Avoid overhead irrigation."
+},
+
+"Pepper bell healthy":{
+"description":"Healthy pepper plant.",
+"symptoms":"Green leaves with no lesions.",
+"treatment":"None needed.",
+"prevention":"Maintain good soil conditions."
+},
+
+"Potato Early blight":{
+"description":"Fungal disease caused by Alternaria solani.",
+"symptoms":"Dark concentric rings on leaves.",
+"treatment":"Apply fungicides.",
+"prevention":"Crop rotation."
+},
+
+"Potato Late blight":{
+"description":"A serious fungal disease affecting potatoes.",
+"symptoms":"Large dark lesions on leaves and stems.",
+"treatment":"Use fungicides immediately.",
+"prevention":"Use resistant varieties."
+},
+
+"Potato healthy":{
+"description":"Healthy potato plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Proper irrigation."
+},
+
+"Raspberry healthy":{
+"description":"Healthy raspberry plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Good soil management."
+},
+
+"Soybean healthy":{
+"description":"Healthy soybean plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Maintain field hygiene."
+},
+
+"Squash Powdery mildew":{
+"description":"A fungal disease affecting squash plants.",
+"symptoms":"White powdery spots on leaves.",
+"treatment":"Apply fungicides.",
+"prevention":"Improve air circulation."
+},
+
+"Strawberry Leaf scorch":{
+"description":"Fungal disease affecting strawberry leaves.",
+"symptoms":"Purple spots turning brown.",
+"treatment":"Remove infected leaves.",
+"prevention":"Avoid excessive moisture."
+},
+
+"Strawberry healthy":{
+"description":"Healthy strawberry plant.",
+"symptoms":"Green leaves with no disease signs.",
+"treatment":"None required.",
+"prevention":"Maintain good plant care."
+},
+
+"Tomato Bacterial spot":{
+"description":"Bacterial disease affecting tomato leaves.",
+"symptoms":"Small dark spots with yellow halos.",
+"treatment":"Copper sprays.",
+"prevention":"Use disease-free seeds."
+},
+
+"Tomato Early blight":{
+"description":"Fungal disease affecting tomatoes.",
+"symptoms":"Dark concentric rings on leaves.",
+"treatment":"Fungicide application.",
+"prevention":"Crop rotation."
+},
+
+"Tomato Late blight":{
+"description":"A destructive disease affecting tomatoes.",
+"symptoms":"Dark greasy spots on leaves.",
+"treatment":"Use fungicides.",
+"prevention":"Avoid wet foliage."
+},
+
+"Tomato Leaf Mold":{
+"description":"Fungal disease in tomatoes.",
+"symptoms":"Yellow spots on leaves with mold underneath.",
+"treatment":"Apply fungicides.",
+"prevention":"Improve ventilation."
+},
+
+"Tomato Septoria leaf spot":{
+"description":"Fungal disease causing leaf spots.",
+"symptoms":"Small circular spots with dark edges.",
+"treatment":"Fungicide spray.",
+"prevention":"Remove infected leaves."
+},
+
+"Tomato Spider mites Two spotted spider mite":{
+"description":"Mite infestation damaging tomato plants.",
+"symptoms":"Yellow speckled leaves and webbing.",
+"treatment":"Use miticides.",
+"prevention":"Regular plant inspection."
+},
+
+"Tomato Target Spot":{
+"description":"Fungal disease causing target-shaped spots.",
+"symptoms":"Brown lesions with concentric rings.",
+"treatment":"Apply fungicides.",
+"prevention":"Improve plant spacing."
+},
+
+"Tomato Tomato Yellow Leaf Curl Virus":{
+"description":"Viral disease affecting tomato plants.",
+"symptoms":"Leaf curling and yellowing.",
+"treatment":"Remove infected plants.",
+"prevention":"Control whiteflies."
+},
+
+"Tomato Tomato mosaic virus":{
+"description":"Viral disease affecting tomato plants.",
+"symptoms":"Mosaic patterns on leaves.",
+"treatment":"Remove infected plants.",
+"prevention":"Use resistant varieties."
+},
+
+"Tomato healthy":{
+"description":"Healthy tomato plant.",
+"symptoms":"No disease symptoms.",
+"treatment":"None required.",
+"prevention":"Maintain proper care."
+}
+}
